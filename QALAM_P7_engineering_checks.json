@@ -1,0 +1,1538 @@
+{
+  "revision": "P7-A02",
+  "status": "UNBUILT ENGINEERING PROTOTYPE. Nominal checks only. Not a production release.",
+  "geometry": {
+    "deployed": {
+      "bbox_mm": [
+        388.1364646707744,
+        446.9437804129284,
+        612.0000001
+      ],
+      "bounds_mm": [
+        -130.7121548902582,
+        257.4243097805162,
+        -223.47189020646414,
+        223.47189020646422,
+        0.0,
+        612.0000001
+      ],
+      "invalid": [],
+      "interferences_mm3": []
+    },
+    "stowed": {
+      "bbox_mm": [
+        28.250000000000014,
+        30.17025033688165,
+        138.4000001
+      ],
+      "bounds_mm": [
+        -11.45,
+        16.800000000000015,
+        -15.085125168440824,
+        15.085125168440829,
+        -74.8537240588312,
+        63.5462760411688
+      ],
+      "invalid": [],
+      "interferences_mm3": []
+    }
+  },
+  "mass": {
+    "grams": 340.32477861397314,
+    "deployed_cog_mm": [
+      0.02030634026846782,
+      0.01815006301179875,
+      95.43314953861552
+    ],
+    "stowed_cog_mm": [
+      0.02030634026846897,
+      0.018150063011797085,
+      1.1889373889562747
+    ],
+    "basis": "CAD volume x specified density. Finish, adhesive and case excluded."
+  },
+  "BOM": [
+    {
+      "part": "B01_Fixed_hub_and_heel_stops",
+      "role": "frame",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 26.4132
+    },
+    {
+      "part": "B02_Lower_slide_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.1634
+    },
+    {
+      "part": "B03_Upper_slide_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.1538
+    },
+    {
+      "part": "B04_Permanent_slide_key",
+      "role": "hardware",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.0162
+    },
+    {
+      "part": "K01_Release_leaf",
+      "role": "spring",
+      "material": "301 spring stainless; certified strip required",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.0705
+    },
+    {
+      "part": "K06_Captive_return_clip",
+      "role": "spring",
+      "material": "301 spring stainless; certified strip required",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.0089
+    },
+    {
+      "part": "K02_Positive_index_pin",
+      "role": "hardware",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.2356
+    },
+    {
+      "part": "K03_Pin_guard",
+      "role": "hardware",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 0.0446
+    },
+    {
+      "part": "K04_Factory_M2_pull_head",
+      "role": "hardware",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 0.1564
+    },
+    {
+      "part": "K05_Factory_M1_6_leaf_screw",
+      "role": "hardware",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 0.0593
+    },
+    {
+      "part": "L1A_Root_lug",
+      "role": "root",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 1.4504
+    },
+    {
+      "part": "L1B_Outer_leg",
+      "role": "leg",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 7.1086
+    },
+    {
+      "part": "L1C_Root_cross_pin",
+      "role": "hardware",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 0.021
+    },
+    {
+      "part": "L1D_Permanent_pivot",
+      "role": "hardware",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.4116
+    },
+    {
+      "part": "L1W_minus",
+      "role": "washer",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0015
+    },
+    {
+      "part": "L1V_minus",
+      "role": "spring",
+      "material": "301 spring stainless; certified strip required",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.0041
+    },
+    {
+      "part": "L1W_plus",
+      "role": "washer",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0015
+    },
+    {
+      "part": "L1V_plus",
+      "role": "spring",
+      "material": "301 spring stainless; certified strip required",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.0041
+    },
+    {
+      "part": "L1E_Middle_leg",
+      "role": "leg",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 3.2951
+    },
+    {
+      "part": "L1F_Inner_leg",
+      "role": "leg",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 3.2184
+    },
+    {
+      "part": "L1G_Swaged_shoe",
+      "role": "shoe",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 0.4572
+    },
+    {
+      "part": "L1H_Sole_pad",
+      "role": "pad",
+      "material": "elastomer compound to qualify",
+      "material_density_g_cm3": 1.15,
+      "mass_g": 0.2406
+    },
+    {
+      "part": "L1J0L_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0099
+    },
+    {
+      "part": "L1J0U_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.015
+    },
+    {
+      "part": "L1Q0C_Split_collet",
+      "role": "collet",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.059
+    },
+    {
+      "part": "L1Q0N_Captive_clamp_nut",
+      "role": "clamp",
+      "material": "C36000 H02 brass; certified stock",
+      "material_density_g_cm3": 8.5,
+      "mass_g": 1.4491
+    },
+    {
+      "part": "L1J1L_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0081
+    },
+    {
+      "part": "L1J1U_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0123
+    },
+    {
+      "part": "L1Q1C_Split_collet",
+      "role": "collet",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0245
+    },
+    {
+      "part": "L1Q1N_Captive_clamp_nut",
+      "role": "clamp",
+      "material": "C36000 H02 brass; certified stock",
+      "material_density_g_cm3": 8.5,
+      "mass_g": 1.7007
+    },
+    {
+      "part": "L1I_Inner_retract_stop",
+      "role": "stop",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0197
+    },
+    {
+      "part": "L2A_Root_lug",
+      "role": "root",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 1.4504
+    },
+    {
+      "part": "L2B_Outer_leg",
+      "role": "leg",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 7.1086
+    },
+    {
+      "part": "L2C_Root_cross_pin",
+      "role": "hardware",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 0.021
+    },
+    {
+      "part": "L2D_Permanent_pivot",
+      "role": "hardware",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.4116
+    },
+    {
+      "part": "L2W_minus",
+      "role": "washer",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0015
+    },
+    {
+      "part": "L2V_minus",
+      "role": "spring",
+      "material": "301 spring stainless; certified strip required",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.0041
+    },
+    {
+      "part": "L2W_plus",
+      "role": "washer",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0015
+    },
+    {
+      "part": "L2V_plus",
+      "role": "spring",
+      "material": "301 spring stainless; certified strip required",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.0041
+    },
+    {
+      "part": "L2E_Middle_leg",
+      "role": "leg",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 3.2951
+    },
+    {
+      "part": "L2F_Inner_leg",
+      "role": "leg",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 3.2184
+    },
+    {
+      "part": "L2G_Swaged_shoe",
+      "role": "shoe",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 0.4572
+    },
+    {
+      "part": "L2H_Sole_pad",
+      "role": "pad",
+      "material": "elastomer compound to qualify",
+      "material_density_g_cm3": 1.15,
+      "mass_g": 0.2406
+    },
+    {
+      "part": "L2J0L_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0099
+    },
+    {
+      "part": "L2J0U_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.015
+    },
+    {
+      "part": "L2Q0C_Split_collet",
+      "role": "collet",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.059
+    },
+    {
+      "part": "L2Q0N_Captive_clamp_nut",
+      "role": "clamp",
+      "material": "C36000 H02 brass; certified stock",
+      "material_density_g_cm3": 8.5,
+      "mass_g": 1.4491
+    },
+    {
+      "part": "L2J1L_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0081
+    },
+    {
+      "part": "L2J1U_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0123
+    },
+    {
+      "part": "L2Q1C_Split_collet",
+      "role": "collet",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0245
+    },
+    {
+      "part": "L2Q1N_Captive_clamp_nut",
+      "role": "clamp",
+      "material": "C36000 H02 brass; certified stock",
+      "material_density_g_cm3": 8.5,
+      "mass_g": 1.7007
+    },
+    {
+      "part": "L2I_Inner_retract_stop",
+      "role": "stop",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0197
+    },
+    {
+      "part": "L3A_Root_lug",
+      "role": "root",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 1.4504
+    },
+    {
+      "part": "L3B_Outer_leg",
+      "role": "leg",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 7.1086
+    },
+    {
+      "part": "L3C_Root_cross_pin",
+      "role": "hardware",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 0.021
+    },
+    {
+      "part": "L3D_Permanent_pivot",
+      "role": "hardware",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.4116
+    },
+    {
+      "part": "L3W_minus",
+      "role": "washer",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0015
+    },
+    {
+      "part": "L3V_minus",
+      "role": "spring",
+      "material": "301 spring stainless; certified strip required",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.0041
+    },
+    {
+      "part": "L3W_plus",
+      "role": "washer",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0015
+    },
+    {
+      "part": "L3V_plus",
+      "role": "spring",
+      "material": "301 spring stainless; certified strip required",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 0.0041
+    },
+    {
+      "part": "L3E_Middle_leg",
+      "role": "leg",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 3.2951
+    },
+    {
+      "part": "L3F_Inner_leg",
+      "role": "leg",
+      "material": "17-4PH H1025; certified yield >=1000 MPa",
+      "material_density_g_cm3": 7.8,
+      "mass_g": 3.2184
+    },
+    {
+      "part": "L3G_Swaged_shoe",
+      "role": "shoe",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 0.4572
+    },
+    {
+      "part": "L3H_Sole_pad",
+      "role": "pad",
+      "material": "elastomer compound to qualify",
+      "material_density_g_cm3": 1.15,
+      "mass_g": 0.2406
+    },
+    {
+      "part": "L3J0L_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0099
+    },
+    {
+      "part": "L3J0U_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.015
+    },
+    {
+      "part": "L3Q0C_Split_collet",
+      "role": "collet",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.059
+    },
+    {
+      "part": "L3Q0N_Captive_clamp_nut",
+      "role": "clamp",
+      "material": "C36000 H02 brass; certified stock",
+      "material_density_g_cm3": 8.5,
+      "mass_g": 1.4491
+    },
+    {
+      "part": "L3J1L_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0081
+    },
+    {
+      "part": "L3J1U_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0123
+    },
+    {
+      "part": "L3Q1C_Split_collet",
+      "role": "collet",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0245
+    },
+    {
+      "part": "L3Q1N_Captive_clamp_nut",
+      "role": "clamp",
+      "material": "C36000 H02 brass; certified stock",
+      "material_density_g_cm3": 8.5,
+      "mass_g": 1.7007
+    },
+    {
+      "part": "L3I_Inner_retract_stop",
+      "role": "stop",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0197
+    },
+    {
+      "part": "T01_Weighted_handle",
+      "role": "pole",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 47.7755
+    },
+    {
+      "part": "M1L_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.07
+    },
+    {
+      "part": "M1U_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0565
+    },
+    {
+      "part": "M1R_Internal_drag",
+      "role": "drag",
+      "material": "elastomer compound to qualify",
+      "material_density_g_cm3": 1.15,
+      "mass_g": 0.01
+    },
+    {
+      "part": "T02_Stainless_stage",
+      "role": "pole",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 13.4163
+    },
+    {
+      "part": "M2L_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0567
+    },
+    {
+      "part": "M2U_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0458
+    },
+    {
+      "part": "M2R_Internal_drag",
+      "role": "drag",
+      "material": "elastomer compound to qualify",
+      "material_density_g_cm3": 1.15,
+      "mass_g": 0.0081
+    },
+    {
+      "part": "T03_Stainless_stage",
+      "role": "pole",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 10.5919
+    },
+    {
+      "part": "M3L_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0434
+    },
+    {
+      "part": "M3U_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.035
+    },
+    {
+      "part": "M3R_Internal_drag",
+      "role": "drag",
+      "material": "elastomer compound to qualify",
+      "material_density_g_cm3": 1.15,
+      "mass_g": 0.0062
+    },
+    {
+      "part": "T04_Stainless_stage",
+      "role": "pole",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 7.7674
+    },
+    {
+      "part": "M4L_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.03
+    },
+    {
+      "part": "M4U_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0243
+    },
+    {
+      "part": "M4R_Internal_drag",
+      "role": "drag",
+      "material": "elastomer compound to qualify",
+      "material_density_g_cm3": 1.15,
+      "mass_g": 0.0043
+    },
+    {
+      "part": "T05_Stainless_stage",
+      "role": "pole",
+      "material": "304 stainless",
+      "material_density_g_cm3": 7.9,
+      "mass_g": 4.9341
+    },
+    {
+      "part": "M5L_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0086
+    },
+    {
+      "part": "M5U_guide",
+      "role": "guide",
+      "material": "POM",
+      "material_density_g_cm3": 1.41,
+      "mass_g": 0.0073
+    },
+    {
+      "part": "M5R_Internal_drag",
+      "role": "drag",
+      "material": "elastomer compound to qualify",
+      "material_density_g_cm3": 1.15,
+      "mass_g": 0.0008
+    },
+    {
+      "part": "T06_PA12_tip",
+      "role": "pole",
+      "material": "PA12",
+      "material_density_g_cm3": 1.02,
+      "mass_g": 0.5672
+    },
+    {
+      "part": "T01B1_Captive_tungsten_ballast",
+      "role": "ballast",
+      "material": "W-Ni-Fe heavy alloy 17.5 g/cm3",
+      "material_density_g_cm3": 17.5,
+      "mass_g": 24.2108
+    },
+    {
+      "part": "T01B2_Captive_tungsten_ballast",
+      "role": "ballast",
+      "material": "W-Ni-Fe heavy alloy 17.5 g/cm3",
+      "material_density_g_cm3": 17.5,
+      "mass_g": 143.6609
+    },
+    {
+      "part": "C01_Amber_marker",
+      "role": "cap",
+      "material": "PA12",
+      "material_density_g_cm3": 1.02,
+      "mass_g": 1.1353
+    }
+  ],
+  "folded_clamp_clearances": [
+    {
+      "part": "L1Q0N_Captive_clamp_nut",
+      "minimum_to_handle_mm": 0.20000000000000995
+    },
+    {
+      "part": "L2Q0N_Captive_clamp_nut",
+      "minimum_to_handle_mm": 0.20000000000000995
+    },
+    {
+      "part": "L3Q0N_Captive_clamp_nut",
+      "minimum_to_handle_mm": 0.20000000000000995
+    }
+  ],
+  "leg_fits": {
+    "overlap_mm": 20.0,
+    "guide_nominal_diametral_clearance_mm": 0.04,
+    "collar_local_start_end_mm": [
+      0.5,
+      4.5
+    ],
+    "lower_guide_from_parent_tip_mm": [
+      15.5,
+      13.0
+    ],
+    "guide_centre_separation_mm": 11.76,
+    "body_to_folded_outer_nut_nominal_clearance_mm": 0.2
+  },
+  "motion": [
+    {
+      "name": "stowed: leg 1 clamp 1 loosens 1.2 turns",
+      "samples": 13,
+      "maximum_step": 0.050000000000000044,
+      "conflicts": []
+    },
+    {
+      "name": "stowed: leg 1 clamp 2 loosens 1.2 turns",
+      "samples": 13,
+      "maximum_step": 0.050000000000000044,
+      "conflicts": []
+    },
+    {
+      "name": "stowed: leg 2 clamp 1 loosens 1.2 turns",
+      "samples": 13,
+      "maximum_step": 0.050000000000000044,
+      "conflicts": []
+    },
+    {
+      "name": "stowed: leg 2 clamp 2 loosens 1.2 turns",
+      "samples": 13,
+      "maximum_step": 0.050000000000000044,
+      "conflicts": []
+    },
+    {
+      "name": "stowed: leg 3 clamp 1 loosens 1.2 turns",
+      "samples": 13,
+      "maximum_step": 0.050000000000000044,
+      "conflicts": []
+    },
+    {
+      "name": "stowed: leg 3 clamp 2 loosens 1.2 turns",
+      "samples": 13,
+      "maximum_step": 0.050000000000000044,
+      "conflicts": []
+    },
+    {
+      "name": "deployed: leg 1 clamp 1 loosens 1.2 turns",
+      "samples": 13,
+      "maximum_step": 0.050000000000000044,
+      "conflicts": []
+    },
+    {
+      "name": "deployed: leg 1 clamp 2 loosens 1.2 turns",
+      "samples": 13,
+      "maximum_step": 0.050000000000000044,
+      "conflicts": []
+    },
+    {
+      "name": "deployed: leg 2 clamp 1 loosens 1.2 turns",
+      "samples": 13,
+      "maximum_step": 0.050000000000000044,
+      "conflicts": []
+    },
+    {
+      "name": "deployed: leg 2 clamp 2 loosens 1.2 turns",
+      "samples": 13,
+      "maximum_step": 0.050000000000000044,
+      "conflicts": []
+    },
+    {
+      "name": "deployed: leg 3 clamp 1 loosens 1.2 turns",
+      "samples": 13,
+      "maximum_step": 0.050000000000000044,
+      "conflicts": []
+    },
+    {
+      "name": "deployed: leg 3 clamp 2 loosens 1.2 turns",
+      "samples": 13,
+      "maximum_step": 0.050000000000000044,
+      "conflicts": []
+    },
+    {
+      "name": "leg 1 opens downward",
+      "samples": 40,
+      "maximum_step": 2.0,
+      "conflicts": []
+    },
+    {
+      "name": "leg 2 opens downward",
+      "samples": 40,
+      "maximum_step": 2.0,
+      "conflicts": []
+    },
+    {
+      "name": "leg 3 opens downward",
+      "samples": 40,
+      "maximum_step": 2.0,
+      "conflicts": []
+    },
+    {
+      "name": "weighted handle slides up",
+      "samples": 48,
+      "maximum_step": 1.794162142052599,
+      "conflicts": []
+    },
+    {
+      "name": "leg 1 slider 1 / order (0, 1)",
+      "samples": 21,
+      "maximum_step": 3.25,
+      "conflicts": []
+    },
+    {
+      "name": "leg 1 slider 2 / order (0, 1)",
+      "samples": 21,
+      "maximum_step": 2.75,
+      "conflicts": []
+    },
+    {
+      "name": "leg 2 slider 1 / order (0, 1)",
+      "samples": 21,
+      "maximum_step": 3.25,
+      "conflicts": []
+    },
+    {
+      "name": "leg 2 slider 2 / order (0, 1)",
+      "samples": 21,
+      "maximum_step": 2.75,
+      "conflicts": []
+    },
+    {
+      "name": "leg 3 slider 1 / order (0, 1)",
+      "samples": 21,
+      "maximum_step": 3.25,
+      "conflicts": []
+    },
+    {
+      "name": "leg 3 slider 2 / order (0, 1)",
+      "samples": 21,
+      "maximum_step": 2.75,
+      "conflicts": []
+    },
+    {
+      "name": "leg 1 slider 2 / order (1, 0)",
+      "samples": 21,
+      "maximum_step": 2.75,
+      "conflicts": []
+    },
+    {
+      "name": "leg 1 slider 1 / order (1, 0)",
+      "samples": 21,
+      "maximum_step": 3.25,
+      "conflicts": []
+    },
+    {
+      "name": "leg 2 slider 2 / order (1, 0)",
+      "samples": 21,
+      "maximum_step": 2.75,
+      "conflicts": []
+    },
+    {
+      "name": "leg 2 slider 1 / order (1, 0)",
+      "samples": 21,
+      "maximum_step": 3.25,
+      "conflicts": []
+    },
+    {
+      "name": "leg 3 slider 2 / order (1, 0)",
+      "samples": 21,
+      "maximum_step": 2.75,
+      "conflicts": []
+    },
+    {
+      "name": "leg 3 slider 1 / order (1, 0)",
+      "samples": 21,
+      "maximum_step": 3.25,
+      "conflicts": []
+    },
+    {
+      "name": "pole joint 5 / inner first",
+      "samples": 24,
+      "maximum_step": 4.8855589829722135,
+      "conflicts": []
+    },
+    {
+      "name": "pole joint 4 / inner first",
+      "samples": 24,
+      "maximum_step": 4.8855589829722135,
+      "conflicts": []
+    },
+    {
+      "name": "pole joint 3 / inner first",
+      "samples": 24,
+      "maximum_step": 4.8855589829722135,
+      "conflicts": []
+    },
+    {
+      "name": "pole joint 2 / inner first",
+      "samples": 24,
+      "maximum_step": 4.8855589829722135,
+      "conflicts": []
+    },
+    {
+      "name": "pole joint 1 / inner first",
+      "samples": 24,
+      "maximum_step": 4.8855589829722135,
+      "conflicts": []
+    },
+    {
+      "name": "pole joint 1 / outer first",
+      "samples": 24,
+      "maximum_step": 4.8855589829722135,
+      "conflicts": []
+    },
+    {
+      "name": "pole joint 2 / outer first",
+      "samples": 24,
+      "maximum_step": 4.8855589829722135,
+      "conflicts": []
+    },
+    {
+      "name": "pole joint 3 / outer first",
+      "samples": 24,
+      "maximum_step": 4.8855589829722135,
+      "conflicts": []
+    },
+    {
+      "name": "pole joint 4 / outer first",
+      "samples": 24,
+      "maximum_step": 4.8855589829722135,
+      "conflicts": []
+    },
+    {
+      "name": "pole joint 5 / outer first",
+      "samples": 24,
+      "maximum_step": 4.8855589829722135,
+      "conflicts": []
+    }
+  ],
+  "sampled_pose_count": 972,
+  "mechanical_stops": [
+    {
+      "name": "leaf inward return coupling",
+      "blocking_volume_mm3": 0.6985555003495546
+    },
+    {
+      "name": "leaf outward release coupling",
+      "blocking_volume_mm3": 0.7282211771021331
+    },
+    {
+      "name": "return clip captured in pin groove",
+      "blocking_volume_mm3": 0.0775059120380827
+    },
+    {
+      "name": "index pin inward hard stop",
+      "blocking_volume_mm3": 0.7209955139988602
+    },
+    {
+      "name": "leg 1 upward floor-load stop",
+      "blocking_volume_mm3": 0.3274521789242113
+    },
+    {
+      "name": "leg 2 upward floor-load stop",
+      "blocking_volume_mm3": 0.32745217892421097
+    },
+    {
+      "name": "leg 3 upward floor-load stop",
+      "blocking_volume_mm3": 0.3274521789242087
+    },
+    {
+      "name": "handle pull-out +0.20",
+      "blocking_volume_mm3": 4.294079635373638
+    },
+    {
+      "name": "handle downward latch -0.20",
+      "blocking_volume_mm3": 0.46622171377452676
+    },
+    {
+      "name": "pole joint 1 captive stop",
+      "blocking_volume_mm3": 2.82875285714605
+    },
+    {
+      "name": "pole joint 2 captive stop",
+      "blocking_volume_mm3": 2.2883989207277518
+    },
+    {
+      "name": "pole joint 3 captive stop",
+      "blocking_volume_mm3": 1.7480449843097914
+    },
+    {
+      "name": "pole joint 4 captive stop",
+      "blocking_volume_mm3": 1.207691047892677
+    },
+    {
+      "name": "pole joint 5 captive stop",
+      "blocking_volume_mm3": 0.3076247526393989
+    },
+    {
+      "name": "leg 1 slider 1 captive stop",
+      "blocking_volume_mm3": 0.4546512888276149
+    },
+    {
+      "name": "leg 1 slider 2 captive stop",
+      "blocking_volume_mm3": 0.38585040971392526
+    },
+    {
+      "name": "leg 1 shoe swage retention",
+      "blocking_volume_mm3": 0.43353978619550126
+    },
+    {
+      "name": "leg 2 slider 1 captive stop",
+      "blocking_volume_mm3": 0.4546512888275277
+    },
+    {
+      "name": "leg 2 slider 2 captive stop",
+      "blocking_volume_mm3": 0.3858504097139426
+    },
+    {
+      "name": "leg 2 shoe swage retention",
+      "blocking_volume_mm3": 0.4335397861954843
+    },
+    {
+      "name": "leg 3 slider 1 captive stop",
+      "blocking_volume_mm3": 0.4546512888276432
+    },
+    {
+      "name": "leg 3 slider 2 captive stop",
+      "blocking_volume_mm3": 0.38585040971398216
+    },
+    {
+      "name": "leg 3 shoe swage retention",
+      "blocking_volume_mm3": 0.43353978619535527
+    },
+    {
+      "name": "L1Q0N_Captive_clamp_nut capture lip (1.5 mm total opening)",
+      "blocking_volume_mm3": 0.38453094079917616
+    },
+    {
+      "name": "L1Q1N_Captive_clamp_nut capture lip (1.5 mm total opening)",
+      "blocking_volume_mm3": 0.2588672346558192
+    },
+    {
+      "name": "L2Q0N_Captive_clamp_nut capture lip (1.5 mm total opening)",
+      "blocking_volume_mm3": 0.3845309407996238
+    },
+    {
+      "name": "L2Q1N_Captive_clamp_nut capture lip (1.5 mm total opening)",
+      "blocking_volume_mm3": 0.258867234655896
+    },
+    {
+      "name": "L3Q0N_Captive_clamp_nut capture lip (1.5 mm total opening)",
+      "blocking_volume_mm3": 0.3845309407994151
+    },
+    {
+      "name": "L3Q1N_Captive_clamp_nut capture lip (1.5 mm total opening)",
+      "blocking_volume_mm3": 0.2588672346559
+    }
+  ],
+  "free_rotation": [
+    {
+      "name": "stowed: leg 1 slider 1 free roll",
+      "samples": 13,
+      "maximum_step": 30.0,
+      "conflicts": []
+    },
+    {
+      "name": "stowed: leg 1 slider 2 free roll",
+      "samples": 13,
+      "maximum_step": 30.0,
+      "conflicts": []
+    },
+    {
+      "name": "stowed: leg 2 slider 1 free roll",
+      "samples": 13,
+      "maximum_step": 30.0,
+      "conflicts": []
+    },
+    {
+      "name": "stowed: leg 2 slider 2 free roll",
+      "samples": 13,
+      "maximum_step": 30.0,
+      "conflicts": []
+    },
+    {
+      "name": "stowed: leg 3 slider 1 free roll",
+      "samples": 13,
+      "maximum_step": 30.0,
+      "conflicts": []
+    },
+    {
+      "name": "stowed: leg 3 slider 2 free roll",
+      "samples": 13,
+      "maximum_step": 30.0,
+      "conflicts": []
+    },
+    {
+      "name": "deployed: leg 1 slider 1 free roll",
+      "samples": 13,
+      "maximum_step": 30.0,
+      "conflicts": []
+    },
+    {
+      "name": "deployed: leg 1 slider 2 free roll",
+      "samples": 13,
+      "maximum_step": 30.0,
+      "conflicts": []
+    },
+    {
+      "name": "deployed: leg 2 slider 1 free roll",
+      "samples": 13,
+      "maximum_step": 30.0,
+      "conflicts": []
+    },
+    {
+      "name": "deployed: leg 2 slider 2 free roll",
+      "samples": 13,
+      "maximum_step": 30.0,
+      "conflicts": []
+    },
+    {
+      "name": "deployed: leg 3 slider 1 free roll",
+      "samples": 13,
+      "maximum_step": 30.0,
+      "conflicts": []
+    },
+    {
+      "name": "deployed: leg 3 slider 2 free roll",
+      "samples": 13,
+      "maximum_step": 30.0,
+      "conflicts": []
+    }
+  ],
+  "leg_clamps": {
+    "type": "Captive threaded nuts with split POM cones; friction clamping, not a positive latch.",
+    "threads": [
+      "M6 x 0.5 RH, 6g / 6H",
+      "M4 x 0.5 RH, 6g / 6H"
+    ],
+    "nut_OD_mm": [
+      7.6,
+      6.5
+    ],
+    "nut_length_mm": 9.4,
+    "cone_half_angle_deg": 5.710593137499643,
+    "unlock_travel_mm": 0.6,
+    "unlock_turns": 1.2,
+    "thread_engagement_locked_mm": 4.8,
+    "physical_requirement": "20 N inward axial load per locked slider, 10 s, <=0.5 mm movement. Tighten at <=0.06 Nm; validate usability and repeat after cycle/lint exposure.",
+    "not_validated": "Threads use smooth major diameter CAD envelopes. Installed cones show nominal rod contact; actual free dimensions, compression, friction and retention strength require supplier coupon tests."
+  },
+  "stability": {
+    "pads": [
+      {
+        "part": "L1H_Sole_pad",
+        "centre_xy_mm": [
+          253.4243097805162,
+          0.0
+        ],
+        "bottom_z_mm": 0.0,
+        "outer_diameter_mm": 8.0,
+        "nominal_tread_at_ground_mm": 2.0,
+        "contact_area": "Deformed elastomer area is not calculated; measure on intended rug."
+      },
+      {
+        "part": "L2H_Sole_pad",
+        "centre_xy_mm": [
+          -126.71215489025805,
+          219.47189020646422
+        ],
+        "bottom_z_mm": 0.0,
+        "outer_diameter_mm": 8.0,
+        "nominal_tread_at_ground_mm": 2.0,
+        "contact_area": "Deformed elastomer area is not calculated; measure on intended rug."
+      },
+      {
+        "part": "L3H_Sole_pad",
+        "centre_xy_mm": [
+          -126.71215489025822,
+          -219.47189020646414
+        ],
+        "bottom_z_mm": 0.0,
+        "outer_diameter_mm": 8.0,
+        "nominal_tread_at_ground_mm": 2.0,
+        "contact_area": "Deformed elastomer area is not calculated; measure on intended rug."
+      }
+    ],
+    "minimum_margin_mm": 126.68628330447538,
+    "foot_centre_radius_mm": 253.4243097805162,
+    "tip_N": 0.6908637716130615,
+    "tip_gf": 70.44849888729193,
+    "target_top_push_N": 0.5,
+    "reactions": [
+      {
+        "azimuth_deg": 0.0,
+        "normal_reactions_N": [
+          1.9176343558428761,
+          0.7100438185731924,
+          0.7097678157786502
+        ]
+      },
+      {
+        "azimuth_deg": 15.0,
+        "normal_reactions_N": [
+          1.8902055292908764,
+          0.9041882352698281,
+          0.5430522256340148
+        ]
+      },
+      {
+        "azimuth_deg": 30.0,
+        "normal_reactions_N": [
+          1.8097882788361164,
+          1.1125308573594062,
+          0.41512685399919685
+        ]
+      },
+      {
+        "azimuth_deg": 45.0,
+        "normal_reactions_N": [
+          1.6818629072012983,
+          1.3208734794489838,
+          0.33470960354443663
+        ]
+      },
+      {
+        "azimuth_deg": 60.0,
+        "normal_reactions_N": [
+          1.5151473170566627,
+          1.5150178961456193,
+          0.30728077699243683
+        ]
+      },
+      {
+        "azimuth_deg": 75.0,
+        "normal_reactions_N": [
+          1.3210029003600272,
+          1.681733486290255,
+          0.33470960354443663
+        ]
+      },
+      {
+        "azimuth_deg": 90.0,
+        "normal_reactions_N": [
+          1.1126602782704493,
+          1.809658857925073,
+          0.41512685399919674
+        ]
+      },
+      {
+        "azimuth_deg": 105.0,
+        "normal_reactions_N": [
+          0.9043176561808712,
+          1.8900761083798332,
+          0.5430522256340148
+        ]
+      },
+      {
+        "azimuth_deg": 120.0,
+        "normal_reactions_N": [
+          0.710173239484236,
+          1.9175049349318327,
+          0.7097678157786502
+        ]
+      },
+      {
+        "azimuth_deg": 135.0,
+        "normal_reactions_N": [
+          0.5434576493396003,
+          1.890076108379833,
+          0.9039122324752856
+        ]
+      },
+      {
+        "azimuth_deg": 150.0,
+        "normal_reactions_N": [
+          0.4155322777047821,
+          1.8096588579250725,
+          1.1122548545648636
+        ]
+      },
+      {
+        "azimuth_deg": 165.0,
+        "normal_reactions_N": [
+          0.33511502725002273,
+          1.681733486290255,
+          1.3205974766544417
+        ]
+      },
+      {
+        "azimuth_deg": 180.0,
+        "normal_reactions_N": [
+          0.3076862006980228,
+          1.5150178961456193,
+          1.5147418933510772
+        ]
+      },
+      {
+        "azimuth_deg": 195.0,
+        "normal_reactions_N": [
+          0.3351150272500226,
+          1.3208734794489836,
+          1.6814574834957128
+        ]
+      },
+      {
+        "azimuth_deg": 210.0,
+        "normal_reactions_N": [
+          0.41553227770478224,
+          1.112530857359405,
+          1.8093828551305304
+        ]
+      },
+      {
+        "azimuth_deg": 225.0,
+        "normal_reactions_N": [
+          0.5434576493396006,
+          0.9041882352698275,
+          1.8898001055852907
+        ]
+      },
+      {
+        "azimuth_deg": 240.0,
+        "normal_reactions_N": [
+          0.7101732394842358,
+          0.7100438185731922,
+          1.9172289321372904
+        ]
+      },
+      {
+        "azimuth_deg": 255.0,
+        "normal_reactions_N": [
+          0.904317656180872,
+          0.5433282284285565,
+          1.8898001055852907
+        ]
+      },
+      {
+        "azimuth_deg": 270.0,
+        "normal_reactions_N": [
+          1.11266027827045,
+          0.41540285679373884,
+          1.8093828551305309
+        ]
+      },
+      {
+        "azimuth_deg": 285.0,
+        "normal_reactions_N": [
+          1.3210029003600277,
+          0.3349856063389787,
+          1.6814574834957128
+        ]
+      },
+      {
+        "azimuth_deg": 300.0,
+        "normal_reactions_N": [
+          1.515147317056663,
+          0.30755677978697854,
+          1.5147418933510768
+        ]
+      },
+      {
+        "azimuth_deg": 315.0,
+        "normal_reactions_N": [
+          1.6818629072012985,
+          0.3349856063389787,
+          1.3205974766544417
+        ]
+      },
+      {
+        "azimuth_deg": 330.0,
+        "normal_reactions_N": [
+          1.8097882788361164,
+          0.4154028567937384,
+          1.112254854564864
+        ]
+      },
+      {
+        "azimuth_deg": 345.0,
+        "normal_reactions_N": [
+          1.8902055292908764,
+          0.543328228428557,
+          0.9039122324752856
+        ]
+      }
+    ],
+    "slider_axial_load_bound_N": 0.88777240166042,
+    "height_used_mm": 612.0,
+    "basis": "Conservative unloaded CAD height; level rigid floor, no slip, full extension; foot-centre triangle. Pad footprint excluded. Not a brush, impact, slope or rug rating."
+  },
+  "packing": {
+    "length_mm": 138.4000001,
+    "diameter_bound_mm": 33.92000000000003,
+    "basis": "Nominal mesh radial bound plus .16 mm radius allowance. Case and clothing fit untested."
+  },
+  "index": {
+    "pin_diameter_mm": 2.0,
+    "station_bore_mm": 2.1,
+    "engagement_nominal_mm": 1.8,
+    "engagement_minimum_assembly_mm": 1.6,
+    "steel_station_radial_wall_mm": 2.8,
+    "steel_station_axial_length_mm": 6.0,
+    "station_z_local_mm": [
+      17.0,
+      101.32562067647186
+    ],
+    "release_travel_mm": 2.05,
+    "hard_stop_mm": 2.15,
+    "pin_bending_screen_MPa": 39.470425886790046,
+    "steel_station_average_bearing_MPa": 6.25,
+    "hub_guide_land_length_mm": 0.9,
+    "hub_average_bearing_MPa": 11.11111111111111,
+    "basis": "20 N downward handle proof. Average bearing and ideal cantilever pin screens; weld and local notch stresses unproved."
+  },
+  "screens": {
+    "hub_downward_proof_N": 5,
+    "proof_foot_N": 3.0,
+    "root_moment_Nmm": 721.8729293415486,
+    "outer_leg_stress_MPa": 70.55547245711792,
+    "middle_leg_stress_MPa": 130.04860551367673,
+    "inner_leg_stress_MPa": 151.3526639044222,
+    "local_stress_allowance_factor": 3,
+    "outer_leg_yield_required_min_MPa": 1000,
+    "H1025_yield_required_min_MPa": 1000,
+    "heel_lever_lower_bound_mm": 2.0,
+    "heel_reaction_N": 360.9364646707743,
+    "heel_average_bearing_MPa": 98.08056105184085,
+    "heel_stop_centre_point_load_beam_MPa": 292.9692299101339,
+    "H1025_3_0mm_pivot_centre_load_bending_MPa": 219.67563785004626,
+    "leaf_release_screen_MPa": 836.7768595041322,
+    "301_leaf_yield_required_min_MPa": 1100,
+    "pole_compliance_mm_per_N": 94.12329221118407,
+    "force_for_20mm_tip_bend_N": 0.21248725506887367,
+    "PA12_stress_at_20mm_MPa": 13.273779739366974,
+    "PA12_Euler_reference_N": 0.9883402196102552,
+    "base_guide_separation_mm": 10.865000000000002,
+    "base_guide_reaction_at_0_50N_N": 25.626034241087485,
+    "basis": "Idealized linear beam and average bearing screens. Root hub notch/bridge stress, formed collars, welds, swaging, guide fixing, friction, damping and fatigue are NOT validated.",
+    "outer_thread_root_bending_MPa": 49.614307785171356,
+    "middle_thread_root_bending_MPa": 157.10123429585087,
+    "middle_thread_root_combined_0_06Nm_MPa": 161.20185273380966,
+    "thread_minimum_root_diameters_mm": [
+      5.38,
+      3.38
+    ],
+    "ideal_leg_vertical_compliance_mm_per_N": 1.734670148308958,
+    "ideal_static_leg_settlement_mm": 1.9297893102614037
+  },
+  "pole_fits": {
+    "overlap_mm": 19.9,
+    "collar_local_start_mm": 0.5,
+    "collar_local_end_mm": 5.5,
+    "lower_guide_from_parent_tip_mm": [
+      14.4,
+      11.2
+    ],
+    "guide_separations_mm": [
+      10.908200000000015,
+      10.908200000000015,
+      10.908200000000015,
+      10.908200000000015,
+      10.848900000000008
+    ],
+    "nominal_guide_bore_clearance_mm": 0.04,
+    "required_shop_fit": "Guide bore after fixing: child OD +0.03 to +0.05 mm, clean dry condition. Develop fit for drag and temperature."
+  },
+  "height": {
+    "unloaded_CAD_top_mm": 612.0,
+    "standing_target_mm": 610.0,
+    "estimated_ideal_loaded_height_mm": 610.0702106897386,
+    "basis": "Ideal linear leg bending only. Boot compression, contact compliance and guide play require the standing height test."
+  },
+  "physical_release_tests": [
+    "0.50 N top push, 12 directions on hard floor and intended rug",
+    "5 N downward hub proof; each complete leg 3 N vertical foot fixture proof",
+    "20 N captive section and handle pull-out",
+    "20 N inward axial load at each clamped slider on a fixture; <=0.5 mm movement in 10 s; repeat after life/lint tests",
+    "20 N crimped foot pull-off",
+    "30 N amber cap pull-off",
+    "20 mm brush return settled within 5 mm by 3 s",
+    "200 complete sample cycles; three preproduction units x 10000 cycles",
+    "Hinge transport drag .025-.050 Nm; legs remain folded during carry and fully open when lifted",
+    "Unlocked leg slider force <=2 N; clamp tightening <=0.06 Nm; steel pole stages 1-2.5 N; PA12 stage .15-.30 N",
+    "Manufacturing/tolerance review of thin hub bridges, clamp friction and nut retention, deep-bored middle tubes, welds and swages"
+  ]
+}

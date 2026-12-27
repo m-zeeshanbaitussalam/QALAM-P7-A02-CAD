@@ -1,0 +1,98 @@
+part,role,material,material_density_g_cm3,mass_g
+B01_Fixed_hub_and_heel_stops,frame,17-4PH H1025; certified yield >=1000 MPa,7.8,26.4132
+B02_Lower_slide_guide,guide,POM,1.41,0.1634
+B03_Upper_slide_guide,guide,POM,1.41,0.1538
+B04_Permanent_slide_key,hardware,17-4PH H1025; certified yield >=1000 MPa,7.8,0.0162
+K01_Release_leaf,spring,301 spring stainless; certified strip required,7.8,0.0705
+K06_Captive_return_clip,spring,301 spring stainless; certified strip required,7.8,0.0089
+K02_Positive_index_pin,hardware,17-4PH H1025; certified yield >=1000 MPa,7.8,0.2356
+K03_Pin_guard,hardware,304 stainless,7.9,0.0446
+K04_Factory_M2_pull_head,hardware,304 stainless,7.9,0.1564
+K05_Factory_M1_6_leaf_screw,hardware,304 stainless,7.9,0.0593
+L1A_Root_lug,root,17-4PH H1025; certified yield >=1000 MPa,7.8,1.4504
+L1B_Outer_leg,leg,17-4PH H1025; certified yield >=1000 MPa,7.8,7.1086
+L1C_Root_cross_pin,hardware,304 stainless,7.9,0.021
+L1D_Permanent_pivot,hardware,17-4PH H1025; certified yield >=1000 MPa,7.8,0.4116
+L1W_minus,washer,POM,1.41,0.0015
+L1V_minus,spring,301 spring stainless; certified strip required,7.8,0.0041
+L1W_plus,washer,POM,1.41,0.0015
+L1V_plus,spring,301 spring stainless; certified strip required,7.8,0.0041
+L1E_Middle_leg,leg,17-4PH H1025; certified yield >=1000 MPa,7.8,3.2951
+L1F_Inner_leg,leg,17-4PH H1025; certified yield >=1000 MPa,7.8,3.2184
+L1G_Swaged_shoe,shoe,304 stainless,7.9,0.4572
+L1H_Sole_pad,pad,elastomer compound to qualify,1.15,0.2406
+L1J0L_guide,guide,POM,1.41,0.0099
+L1J0U_guide,guide,POM,1.41,0.015
+L1Q0C_Split_collet,collet,POM,1.41,0.059
+L1Q0N_Captive_clamp_nut,clamp,C36000 H02 brass; certified stock,8.5,1.4491
+L1J1L_guide,guide,POM,1.41,0.0081
+L1J1U_guide,guide,POM,1.41,0.0123
+L1Q1C_Split_collet,collet,POM,1.41,0.0245
+L1Q1N_Captive_clamp_nut,clamp,C36000 H02 brass; certified stock,8.5,1.7007
+L1I_Inner_retract_stop,stop,POM,1.41,0.0197
+L2A_Root_lug,root,17-4PH H1025; certified yield >=1000 MPa,7.8,1.4504
+L2B_Outer_leg,leg,17-4PH H1025; certified yield >=1000 MPa,7.8,7.1086
+L2C_Root_cross_pin,hardware,304 stainless,7.9,0.021
+L2D_Permanent_pivot,hardware,17-4PH H1025; certified yield >=1000 MPa,7.8,0.4116
+L2W_minus,washer,POM,1.41,0.0015
+L2V_minus,spring,301 spring stainless; certified strip required,7.8,0.0041
+L2W_plus,washer,POM,1.41,0.0015
+L2V_plus,spring,301 spring stainless; certified strip required,7.8,0.0041
+L2E_Middle_leg,leg,17-4PH H1025; certified yield >=1000 MPa,7.8,3.2951
+L2F_Inner_leg,leg,17-4PH H1025; certified yield >=1000 MPa,7.8,3.2184
+L2G_Swaged_shoe,shoe,304 stainless,7.9,0.4572
+L2H_Sole_pad,pad,elastomer compound to qualify,1.15,0.2406
+L2J0L_guide,guide,POM,1.41,0.0099
+L2J0U_guide,guide,POM,1.41,0.015
+L2Q0C_Split_collet,collet,POM,1.41,0.059
+L2Q0N_Captive_clamp_nut,clamp,C36000 H02 brass; certified stock,8.5,1.4491
+L2J1L_guide,guide,POM,1.41,0.0081
+L2J1U_guide,guide,POM,1.41,0.0123
+L2Q1C_Split_collet,collet,POM,1.41,0.0245
+L2Q1N_Captive_clamp_nut,clamp,C36000 H02 brass; certified stock,8.5,1.7007
+L2I_Inner_retract_stop,stop,POM,1.41,0.0197
+L3A_Root_lug,root,17-4PH H1025; certified yield >=1000 MPa,7.8,1.4504
+L3B_Outer_leg,leg,17-4PH H1025; certified yield >=1000 MPa,7.8,7.1086
+L3C_Root_cross_pin,hardware,304 stainless,7.9,0.021
+L3D_Permanent_pivot,hardware,17-4PH H1025; certified yield >=1000 MPa,7.8,0.4116
+L3W_minus,washer,POM,1.41,0.0015
+L3V_minus,spring,301 spring stainless; certified strip required,7.8,0.0041
+L3W_plus,washer,POM,1.41,0.0015
+L3V_plus,spring,301 spring stainless; certified strip required,7.8,0.0041
+L3E_Middle_leg,leg,17-4PH H1025; certified yield >=1000 MPa,7.8,3.2951
+L3F_Inner_leg,leg,17-4PH H1025; certified yield >=1000 MPa,7.8,3.2184
+L3G_Swaged_shoe,shoe,304 stainless,7.9,0.4572
+L3H_Sole_pad,pad,elastomer compound to qualify,1.15,0.2406
+L3J0L_guide,guide,POM,1.41,0.0099
+L3J0U_guide,guide,POM,1.41,0.015
+L3Q0C_Split_collet,collet,POM,1.41,0.059
+L3Q0N_Captive_clamp_nut,clamp,C36000 H02 brass; certified stock,8.5,1.4491
+L3J1L_guide,guide,POM,1.41,0.0081
+L3J1U_guide,guide,POM,1.41,0.0123
+L3Q1C_Split_collet,collet,POM,1.41,0.0245
+L3Q1N_Captive_clamp_nut,clamp,C36000 H02 brass; certified stock,8.5,1.7007
+L3I_Inner_retract_stop,stop,POM,1.41,0.0197
+T01_Weighted_handle,pole,304 stainless,7.9,47.7755
+M1L_guide,guide,POM,1.41,0.07
+M1U_guide,guide,POM,1.41,0.0565
+M1R_Internal_drag,drag,elastomer compound to qualify,1.15,0.01
+T02_Stainless_stage,pole,304 stainless,7.9,13.4163
+M2L_guide,guide,POM,1.41,0.0567
+M2U_guide,guide,POM,1.41,0.0458
+M2R_Internal_drag,drag,elastomer compound to qualify,1.15,0.0081
+T03_Stainless_stage,pole,304 stainless,7.9,10.5919
+M3L_guide,guide,POM,1.41,0.0434
+M3U_guide,guide,POM,1.41,0.035
+M3R_Internal_drag,drag,elastomer compound to qualify,1.15,0.0062
+T04_Stainless_stage,pole,304 stainless,7.9,7.7674
+M4L_guide,guide,POM,1.41,0.03
+M4U_guide,guide,POM,1.41,0.0243
+M4R_Internal_drag,drag,elastomer compound to qualify,1.15,0.0043
+T05_Stainless_stage,pole,304 stainless,7.9,4.9341
+M5L_guide,guide,POM,1.41,0.0086
+M5U_guide,guide,POM,1.41,0.0073
+M5R_Internal_drag,drag,elastomer compound to qualify,1.15,0.0008
+T06_PA12_tip,pole,PA12,1.02,0.5672
+T01B1_Captive_tungsten_ballast,ballast,W-Ni-Fe heavy alloy 17.5 g/cm3,17.5,24.2108
+T01B2_Captive_tungsten_ballast,ballast,W-Ni-Fe heavy alloy 17.5 g/cm3,17.5,143.6609
+C01_Amber_marker,cap,PA12,1.02,1.1353
